@@ -1,0 +1,8 @@
+.env
+tmp/
+subs.db
+__pycache__/
+*.pyc
+*.db
+cookies.txt
+crdl/
